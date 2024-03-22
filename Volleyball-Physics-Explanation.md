@@ -1,6 +1,8 @@
 This is a discovery I made about creating volleyball physics in Unity. In no means am I the first to discover it, I am certain that many before me have created similar systems, but this is something that I believe I have a degree of insight in. This page will be an explanation of the code in Player.cs that manages the volleyball physics. Please refer to https://github.com/brian-feng/Volleyball-Simulator/blob/main/Assets/Scripts/Player.cs for the full code. This is not exactly a blog post but I figure this serves the purpose of a public platform and is somewhat more relevant, though this admittedly is not very likely to be found by prospective learners. 
 
 First, we must do some math.
+
+
 <img width="569" alt="image" src="https://github.com/brian-feng/Volleyball-Simulator/assets/42507580/e65f7c0d-af69-4d3d-ab28-cf24288a1335">
 
 This is a 2 dimensional description of the problem. The player is looking at a place on the world and wants the volleyball to go in that direction. In other words, the volleyball should reflect off the line that connects it to the player. This is done by the function GetReflection()
