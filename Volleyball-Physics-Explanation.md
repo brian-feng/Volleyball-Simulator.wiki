@@ -21,6 +21,7 @@ This is a 2 dimensional description of the problem. The player is looking at a p
 First we create a vector that is equal to the direction of the volleyball relative to the player. Then we find planeTangent, which holds a vector that is perpendicular to both the vector where the player is looking and volleyballVector. Then, we have planeNormal, which needs to be perpendicular to the planeTangent and volleyBall vector. Finally, we have reflected, which reflects the planeNormal vector such that it points towards the place where the camera is looking. Also, the vector is normalized for future convenience. 
 
 <img width="539" alt="image" src="https://github.com/brian-feng/Volleyball-Simulator/assets/42507580/d62a0f70-71ee-496c-bcf9-f206ba2b960f">
+
 This image demonstrates the math in 2 dimensions. v1 is volleyballVector, v3 is planeNormal and v4 is reflected. 
 
 
